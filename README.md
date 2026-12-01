@@ -5,7 +5,7 @@
 **A complete web platform for small and medium-sized hotels: online room booking, payments, dining, experiences, weddings, and a full admin console.**
 
 [![Live Demo](https://img.shields.io/badge/demo-live-2ec1ac?style=for-the-badge&logo=vercel&logoColor=white)](https://hms-tan-six.vercel.app)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
+[![License: All rights reserved](https://img.shields.io/badge/license-All_rights_reserved-red?style=for-the-badge)](LICENSE)
 
 ![PHP](https://img.shields.io/badge/PHP-8.3-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
@@ -149,7 +149,7 @@ To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE).
+All rights reserved. This code may not be copied, modified or distributed without written permission. See [LICENSE](LICENSE).
 
 <div align="center">
 
